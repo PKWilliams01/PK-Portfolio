@@ -1,0 +1,57 @@
+/* PK Williams Portfolio — design tokens (placeholder values) */
+
+:root {
+  /* Color: light theme (default) */
+  --color-bg: #f7f7f5;
+  --color-surface: #ffffff;
+  --color-text: #1a1a1a;
+  --color-text-muted: #5c5c5c;
+  --color-border: #d9d9d6;
+  --color-accent: #3a6ea5;
+  --color-accent-contrast: #ffffff;
+  --color-focus-ring: #1d4e89;
+
+  /* Type scale */
+  --font-family-base: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.25rem;
+  --font-size-xl: 1.625rem;
+  --font-size-2xl: 2.125rem;
+  --font-size-3xl: 2.75rem;
+  --line-height-tight: 1.2;
+  --line-height-base: 1.5;
+
+  /* Spacing scale */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.5rem;
+  --space-2xl: 4rem;
+
+  /* Misc */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --transition-base: 150ms ease;
+}
+
+[data-theme='dark'] {
+  --color-bg: #15161a;
+  --color-surface: #1e2025;
+  --color-text: #f1f1ee;
+  --color-text-muted: #a8a8a4;
+  --color-border: #343640;
+  --color-accent: #7fb0e0;
+  --color-accent-contrast: #15161a;
+  --color-focus-ring: #9ccaf0;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-base);
+}
